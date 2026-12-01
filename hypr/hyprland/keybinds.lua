@@ -126,7 +126,7 @@ hl.bind("SUPER + D", fn.toggle_special("communication", "Telegram"))
 
 -- Apps
 hl.bind("SUPER + Q", hl.dsp.exec_cmd("kitty"))
-hl.bind("SUPER + W", hl.dsp.exec_cmd("firefox"))
+hl.bind("SUPER + W", hl.dsp.exec_cmd("epiphany"))
 hl.bind("SUPER + E", hl.dsp.exec_cmd("nautilus"))
 hl.bind("CTRL + ALT + V", hl.dsp.exec_cmd("pavucontrol"))
 
