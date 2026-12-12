@@ -15,8 +15,8 @@ hl.bind("SUPER + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind("SUPER + ALT + L", hl.dsp.exec_cmd("hyprlock"), { locked = true }) -- lock crashed: bring it back (session is still locked, so it needs `locked`)
 
 -- Brightness: DMS moves the OSD immediately, brightnessctl catches up
-hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd('dms ipc call brightness increment 5 ""'), { locked = true, repeating = true })
-hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd('dms ipc call brightness decrement 5 ""'), { locked = true, repeating = true })
+hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd('brightnessctl set 1%+ ""'), { locked = true, repeating = true })
+hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd('brightnessctl set 1%- ""'), { locked = true, repeating = true })
 
 -- Media
 hl.bind("CTRL + SUPER + Space", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
@@ -126,7 +126,7 @@ hl.bind("SUPER + D", fn.toggle_special("communication", "Telegram"))
 
 -- Apps
 hl.bind("SUPER + Q", hl.dsp.exec_cmd("kitty"))
-hl.bind("SUPER + W", hl.dsp.exec_cmd("epiphany"))
+hl.bind("SUPER + W", hl.dsp.exec_cmd("firefox"))
 hl.bind("SUPER + E", hl.dsp.exec_cmd("nautilus"))
 hl.bind("CTRL + ALT + V", hl.dsp.exec_cmd("pavucontrol"))
 
