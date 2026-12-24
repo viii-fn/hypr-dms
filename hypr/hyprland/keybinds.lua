@@ -131,7 +131,7 @@ hl.bind("SUPER + E", hl.dsp.exec_cmd("nautilus"))
 hl.bind("CTRL + ALT + V", hl.dsp.exec_cmd("pavucontrol"))
 
 -- Utilities
-hl.bind("Print", hl.dsp.exec_cmd('grim -g "$(slurp)" - | wl-copy'))
+hl.bind("Print", hl.dsp.exec_cmd('hyprquickframe'))
 hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd('grim -g "$(slurp)" - | wl-copy'))
 hl.bind("SUPER + ALT + R", fn.record(false, true))
 hl.bind("CTRL + ALT + R", fn.record(false, false))

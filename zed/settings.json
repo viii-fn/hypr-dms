@@ -16,7 +16,7 @@
       "horizontal_scroll": true
     },
     "folder_indicator": "icon",
-    "dock": "left"
+    "dock": "right"
   },
   "cursor_shape": "bar",
   "git_panel": {
@@ -38,6 +38,6 @@
   "theme": {
     "mode": "system",
     "light": "DankShell Light",
-    "dark": "DankShell Dark",
+    "dark": "DankShell Dark Transparent",
   },
 }

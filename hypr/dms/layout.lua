@@ -3,30 +3,14 @@
 hl.config({
 	general = {
 		gaps_in = 4,
-		gaps_out = 10,
+		gaps_out = 11,
 		border_size = 2,
 		resize_on_border = false,
-		layout = "dwindle",
-	},
-	dwindle = {
-		preserve_split = false,
-		smart_split = true,
-		force_split = 0,
 	},
 	decoration = {
-		rounding = 17,
+		rounding = 16,
 		blur = {
 			passes = 2,
-		},
-		wobble = {
-			enabled = true,
-			intensity = 0.95,
-			stiffness = 200,
-		},
-	},
-	group = {
-		groupbar = {
-			middle_click_close = false,
 		},
 	},
 })

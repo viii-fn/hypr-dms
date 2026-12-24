@@ -8,10 +8,6 @@ fish_add_path -g -a $HOME/.dotnet $HOME/.dotnet/tools
 status is-interactive; or return
 
 alias rebind='nvim ~/.config/hypr/hyprland.lua'
-alias clean='~/.local/bin/clean.sh'
-alias clean-cache='~/.local/bin/clean-caches'
-alias deepclean='~/.local/bin/deepclean'
-
 # yazi wrapper: after you quit yazi, the shell cd's into the folder you ended in
 function y
     set tmp (mktemp -t "yazi-cwd.XXXXXX")
