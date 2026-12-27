@@ -187,8 +187,8 @@
   ],
   "currentThemeName": "dynamic",
   "currentThemeCategory": "dynamic",
-  "matugenSpec": "2025",
-  "matugenScheme": "scheme-vibrant",
+  "matugenSpec": "dms",
+  "matugenScheme": "scheme-tonal-spot",
   "hyprlandLayoutGapsOverride": 4,
   "hyprlandLayoutGapsOutOverride": 11,
   "dashOptions": {
@@ -259,29 +259,7 @@
       "cursorHideTimeout": 0
     }
   },
-  "desktopWidgetInstances": [
-    {
-      "id": "dw_1797940733145_d7wl8jjq8",
-      "widgetType": "desktopClock",
-      "name": "Clock",
-      "enabled": true,
-      "config": {
-        "style": "overlap",
-        "transparency": 0,
-        "colorMode": "primary",
-        "customColor": "#ffffff",
-        "showDate": false,
-        "showAnalogNumbers": false,
-        "showAnalogSeconds": true,
-        "displayPreferences": [
-          {
-            "name": "eDP-1",
-            "model": "0x1139"
-          }
-        ]
-      }
-    }
-  ],
+  "desktopWidgetInstances": [],
   "controlCenterWidgets": [
     {
       "id": "user",
@@ -401,5 +379,16 @@
     }
   ],
   "useSystemSoundTheme": true,
-  "displayProfileAutoSelect": true
+  "displayProfileAutoSelect": true,
+  "hyprlandTilingLayout": "dwindle",
+  "hyprlandDwindleSmartSplit": true,
+  "hyprlandDwindlePreserveSplit": false,
+  "motionEffect": 2,
+  "springBounce": 2,
+  "animationDuration": 480,
+  "textRenderType": 1,
+  "textRenderQuality": 4,
+  "batteryNotifyLow": true,
+  "batteryLowNotificationType": 0,
+  "avatarRing": "primary"
 }

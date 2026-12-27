@@ -6,6 +6,12 @@ hl.config({
 		gaps_out = 11,
 		border_size = 2,
 		resize_on_border = false,
+		layout = "dwindle",
+	},
+	dwindle = {
+		preserve_split = false,
+		smart_split = true,
+		force_split = 0,
 	},
 	decoration = {
 		rounding = 16,

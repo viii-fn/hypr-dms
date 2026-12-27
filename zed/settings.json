@@ -32,7 +32,7 @@
     }
   },
   "soft_wrap": "editor_width",
-  "icon_theme": "Icons modern material (Dark)",
+  "icon_theme": "Material Icon Theme",
   "ui_font_size": 16,
   "buffer_font_size": 15,
   "theme": {
