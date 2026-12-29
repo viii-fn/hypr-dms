@@ -193,7 +193,11 @@
           "id": "tray",
           "enabled": false
         }
-      ]
+      ],
+      "islandFloating": false,
+      "islandPlacement": "free",
+      "islandMediaAutoSwitch": false,
+      "islandNotificationExpand": false
     }
   ],
   "density": "dense",
@@ -491,5 +495,10 @@
   "matugenTemplateQt5ct": false,
   "matugenTemplateQt6ct": false,
   "matugenTemplateQtengine": false,
-  "matugenTemplateGtk": true
+  "matugenTemplateGtk": true,
+  "hyprlandWobbleEnabled": false,
+  "hyprlandWobbleIntensity": 98,
+  "hyprlandWobbleStiffness": 200,
+  "hyprlandWobbleDamping": 12,
+  "hyprlandWobbleMass": 100
 }
