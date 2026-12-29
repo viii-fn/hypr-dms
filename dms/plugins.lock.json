@@ -1,4 +1,9 @@
 {
   "lockfileVersion": 1,
-  "plugins": {}
+  "plugins": {
+    "depthscape": {
+      "repo": "https://github.com/Tz-slayer/depthscape",
+      "commit": "03b788bf54950dcc13d547baaedf628d02aa57ae"
+    }
+  }
 }
