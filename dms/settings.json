@@ -517,7 +517,7 @@
   ],
   "useSystemSoundTheme": true,
   "displayProfileAutoSelect": true,
-  "hyprlandTilingLayout": "scrolling",
+  "hyprlandTilingLayout": "dwindle",
   "hyprlandDwindleSmartSplit": true,
   "hyprlandDwindlePreserveSplit": false,
   "motionEffect": 2,
@@ -540,11 +540,5 @@
   "matugenTemplateQt5ct": false,
   "matugenTemplateQt6ct": false,
   "matugenTemplateQtengine": false,
-  "matugenTemplateGtk": true,
-  "hyprlandWobbleEnabled": false,
-  "hyprlandWobbleIntensity": 98,
-  "hyprlandWobbleStiffness": 200,
-  "hyprlandWobbleDamping": 12,
-  "hyprlandWobbleMass": 100,
-  "hyprlandGroupbarBlur": true
+  "matugenTemplateGtk": true
 }

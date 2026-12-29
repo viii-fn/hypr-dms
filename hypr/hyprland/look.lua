@@ -53,7 +53,7 @@ try("damage tracking", hl.config, {
 
 try("misc", hl.config, {
     misc = {
-        animate_manual_resizes       = true,  -- drag-resize is not tweened (clients re-layout every frame)
+        animate_manual_resizes       = false,  -- drag-resize is not tweened (clients re-layout every frame)
         animate_mouse_windowdragging = false,  -- dragging is the wobble's job, not a second animation
     },
 })
