@@ -29,6 +29,10 @@ local function resize_by_percent(dx, dy)
     return function()
         local win = hl.get_active_window()
         if not (win and win.size) then return end
+            if dx ~= 0 and dy == 0 and not win.floating then
+                hl.dispatch(hl.dsp.layout(string.format("colresize %+.2f", dx / 100)))
+                return
+            end
         hl.dispatch(hl.dsp.window.resize({
             x = math.floor(win.size.x * dx / 100),
             y = math.floor(win.size.y * dy / 100),

@@ -6,17 +6,23 @@ hl.config({
 		gaps_out = 11,
 		border_size = 2,
 		resize_on_border = false,
-		layout = "dwindle",
+		layout = "scrolling",
 	},
-	dwindle = {
-		preserve_split = false,
-		smart_split = true,
-		force_split = 0,
+	scrolling = {
+		direction = "right",
+		column_width = 0.5,
+		fullscreen_on_one_column = true,
+		follow_focus = 1,
 	},
 	decoration = {
 		rounding = 16,
 		blur = {
 			passes = 2,
+		},
+	},
+	group = {
+		groupbar = {
+			blur = true,
 		},
 	},
 })
