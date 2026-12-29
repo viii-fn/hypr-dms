@@ -120,10 +120,6 @@ hl.bind("SUPER + ALT + F", hl.dsp.window.fullscreen({ mode = "maximized" }))
 hl.bind("SUPER + ALT + space", hl.dsp.window.float())
 hl.bind("SUPER + C", hl.dsp.window.close())
 
--- Special workspaces (launch the app into it if the workspace is empty)
-hl.bind("SUPER + M", fn.toggle_special("music", "spotify"))
-hl.bind("SUPER + D", fn.toggle_special("communication", "Telegram"))
-
 -- Apps
 hl.bind("SUPER + Q", hl.dsp.exec_cmd("kitty"))
 hl.bind("SUPER + W", hl.dsp.exec_cmd("firefox"))
@@ -167,9 +163,3 @@ hl.bind(
         " -a 'Shell' -A 'Test1=I got it!' -A 'Test2=Another action'"
     )
 )
-
--- Special workspace (Super+S toggles it, Super+Alt+S sends the window there)
-hl.bind("SUPER + S", fn.toggle_special("special"))
-hl.bind("SUPER + ALT + S", hl.dsp.window.move({ workspace = "special:special" }))
-hl.bind("CTRL + SUPER + SHIFT + up", hl.dsp.window.move({ workspace = "special:special" }))
-hl.bind("CTRL + SUPER + SHIFT + down", hl.dsp.window.move({ workspace = "e+0" }))

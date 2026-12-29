@@ -97,10 +97,6 @@ hl.window_rule({
     opaque    = true,
 })
 
--- Special workspaces (Super+M music, Super+D communication)
-hl.window_rule({ match = { class = ".*spotify.*" }, workspace = "special:music" })
-hl.window_rule({ match = { class = "discord|equibop|vesktop|org\\.telegram\\.desktop|TelegramDesktop" }, workspace = "special:communication" })
-
 ---------------------
 ---- Layer rules ----
 ---------------------

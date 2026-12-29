@@ -84,20 +84,6 @@ local function move_actions(win)
     end
 end
 
--- Special workspace: show/hide it, and if it is empty, launch `cmd` into it.
--- Show first, launch second: Hyprland opens the window where the focus was at launch time, and the
--- other order hid the workspace as soon as the window appeared.
-local function toggle_special(name, cmd)
-    return function()
-        local launch = cmd
-        for _, ws in ipairs(hl.get_workspaces()) do
-            if ws.name == "special:" .. name and ws.windows > 0 then launch = nil end
-        end
-        hl.dispatch(hl.dsp.workspace.toggle_special(name))
-        if launch then hl.exec_cmd(launch) end
-    end
-end
-
 -- Screen recording with gpu-screen-recorder: press the same bind again to stop.
 local function record(region, sound)
     return function()
@@ -113,6 +99,5 @@ return {
     resize_by_percent = resize_by_percent,
     size_and_center   = size_and_center,
     move_actions      = move_actions,
-    toggle_special    = toggle_special,
     record            = record,
 }
